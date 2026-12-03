@@ -1,5 +1,7 @@
 # kldescent
 
+For the supplementary material attached to the article, please see our [arxiv page](https://arxiv.org/pdf/2610.41599) 
+
 The package learns an optimal drift that steers an assigned initial distribution towards a target distribution while minimising the Kullback-Leibler divergence from a free diffusion.
 
 The underlying SDE is underdamped Langevin dynamics:
